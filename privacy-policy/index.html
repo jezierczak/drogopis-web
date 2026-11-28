@@ -30,7 +30,7 @@
 <main>
 
 <h1>Polityka prywatności aplikacji Drogopis</h1>
-<p class="meta">Ostatnia aktualizacja: 8 listopada 2026 r.</p>
+<p class="meta">Ostatnia aktualizacja: 28 listopada 2026 r.</p>
 
 <p>Drogopis (identyfikator aplikacji <code>com.jezierczak.drogopis</code>) pomaga prowadzić ewidencję przebiegu pojazdu:
 kilometrówkę dla celów PIT/CIT oraz ewidencję przebiegu dla celów VAT. Ta polityka opisuje, jakie dane aplikacja przetwarza,
@@ -59,7 +59,7 @@ gdy użytkownik sam się z nim skontaktuje (np. e-mailem w sprawie aplikacji).</
   <tr><td>Nazwa, NIP i adres firmy</td><td>Nagłówek ewidencji i dokumentów</td><td>Telefon</td></tr>
   <tr><td>Pojazdy: numer rejestracyjny, marka i model, pojemność silnika, stan licznika</td><td>Prowadzenie ewidencji przebiegu</td><td>Telefon</td></tr>
   <tr><td>Przejazdy: czas, trasa GPS, kilometry, miejsca (adresy), cel wyjazdu</td><td>Ewidencja i dokumenty</td><td>Telefon</td></tr>
-  <tr><td>Nazwy i adresy sparowanych urządzeń Bluetooth przypisanych do pojazdu</td><td>Rozpoznanie pojazdu i propozycja rozpoczęcia nagrywania</td><td>Telefon</td></tr>
+  <tr><td>Nazwy i adresy sparowanych urządzeń Bluetooth przypisanych do pojazdu</td><td>Rozpoznanie pojazdu i propozycja rozpoczęcia rejestracji przejazdu</td><td>Telefon</td></tr>
   <tr><td>Ustawienia aplikacji, harmonogram pracy</td><td>Działanie aplikacji</td><td>Telefon</td></tr>
 </table>
 
@@ -67,11 +67,11 @@ gdy użytkownik sam się z nim skontaktuje (np. e-mailem w sprawie aplikacji).</
 <table>
   <tr><th>Uprawnienie</th><th>Po co</th><th>Uwagi</th></tr>
   <tr><td>Lokalizacja (dokładna)</td><td>Liczenie kilometrów i zapis trasy przejazdu</td><td>Wymagane do rejestrowania przejazdów</td></tr>
-  <tr><td>Lokalizacja „Zawsze zezwalaj” (w tle)</td><td>Rozpoczęcie nagrywania z harmonogramu i po restarcie telefonu oraz wykrycie ruchu pojazdu, gdy aplikacja jest zamknięta</td><td>Opcjonalne; bez niego nagrywanie działa tylko przy otwartej aplikacji</td></tr>
+  <tr><td>Lokalizacja „Zawsze zezwalaj” (w tle)</td><td>Rozpoczęcie rejestracji z harmonogramu i po restarcie telefonu oraz wykrycie ruchu pojazdu, gdy aplikacja jest zamknięta</td><td>Opcjonalne; bez niego rejestracja działa tylko przy otwartej aplikacji</td></tr>
   <tr><td>Aktywność fizyczna</td><td>Rozpoznanie, czy użytkownik jest w pojeździe, czy poza nim; mniejsze zużycie baterii</td><td>Opcjonalne; bez niego aplikacja korzysta tylko z GPS</td></tr>
-  <tr><td>Urządzenia w pobliżu (Bluetooth)</td><td>Rozpoznanie pojazdu po jego Bluetooth i pytanie o start nagrywania</td><td>Opcjonalne; dotyczy tylko sparowanych urządzeń</td></tr>
-  <tr><td>Powiadomienia</td><td>Stan nagrywania, pytania o start i koniec przejazdu, podsumowanie dnia</td><td>Opcjonalne</td></tr>
-  <tr><td>Alarmy i przypomnienia</td><td>Włączanie i wyłączanie nagrywania o godzinach z harmonogramu</td><td>Opcjonalne</td></tr>
+  <tr><td>Urządzenia w pobliżu (Bluetooth)</td><td>Rozpoznanie pojazdu po jego Bluetooth i pytanie o start rejestracji</td><td>Opcjonalne; dotyczy tylko sparowanych urządzeń</td></tr>
+  <tr><td>Powiadomienia</td><td>Stan rejestracji, pytania o start i koniec przejazdu, podsumowanie dnia</td><td>Opcjonalne</td></tr>
+  <tr><td>Alarmy i przypomnienia</td><td>Włączanie i wyłączanie rejestracji o godzinach z harmonogramu</td><td>Opcjonalne</td></tr>
   <tr><td>Uruchamianie po restarcie</td><td>Przywrócenie harmonogramu po restarcie telefonu</td><td>—</td></tr>
   <tr><td>Internet</td><td>Mapy, reklamy, płatności i ustalanie adresów</td><td>Aplikacja działa bez internetu poza tymi funkcjami</td></tr>
   <tr><td>Identyfikator reklamowy</td><td>Wyświetlanie reklam w wersji bezpłatnej</td><td>Użytkownicy Premium nie widzą reklam</td></tr>
@@ -99,6 +99,12 @@ Można to wyłączyć w ustawieniach telefonu (Google → Kopia zapasowa).</p>
 <h2>7. Udostępnianie danych</h2>
 <p>Dostawca nie sprzedaje danych i nie przekazuje ich nikomu, ponieważ ich nie posiada. Dane opuszczają telefon tylko w sytuacjach z pkt 5 i 6
 oraz wtedy, gdy użytkownik sam wyeksportuje lub udostępni dokument (PDF, CSV) – np. księgowej lub w innej aplikacji.</p>
+<p><b>Dziennik diagnostyczny.</b> Gdy coś nie działa, użytkownik może sam wysłać dziennik diagnostyczny (opcja „Wyślij dziennik”).
+Aplikacja tworzy wtedy plik ZIP i otwiera systemowe okno udostępniania – to użytkownik wybiera, komu i jaką aplikacją go wyśle.
+Dziennik zawiera stan telefonu i aplikacji (wersja Androida, model, udzielone uprawnienia, ustawienia baterii, tryb rejestracji),
+numery rejestracyjne pojazdów, nazwy i adresy sparowanych urządzeń Bluetooth, historię połączeń Bluetooth oraz zapis pracy mechanizmu wykrywania jazdy
+z ostatnich 3 dni (czas, prędkość, dokładność GPS, rozpoznana aktywność). Dziennik nie zawiera danych kierowcy i firmy,
+przejazdów ani współrzędnych tras. Dostawca wykorzystuje otrzymany dziennik wyłącznie do znalezienia i usunięcia błędu i usuwa go po zakończeniu sprawy.</p>
 
 <h2>8. Jak długo i jak usunąć dane</h2>
 <p>Dane są przechowywane do czasu ich usunięcia przez użytkownika. Aplikacja nie usuwa ewidencji automatycznie – obowiązek jej
